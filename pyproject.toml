@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "swapspread-rv"
+version = "0.1.0"
+description = "PCA relative value on the USD SOFR swap spread curve"
+requires-python = ">=3.9"
+dependencies = ["numpy>=1.23", "pandas>=1.5", "yfinance>=0.2.40", "matplotlib>=3.6"]
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+
+[project.scripts]
+swapspread-rv = "swapspread_rv.cli:main"
+
+[tool.setuptools]
+packages = ["swapspread_rv"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
