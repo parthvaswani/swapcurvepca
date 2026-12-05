@@ -39,6 +39,17 @@ Swap spread = SOFR swap rate − Treasury yield.
 | Long spread | Pay fixed swap + buy Treasury | spread widens |
 | Short spread | Receive fixed swap + sell Treasury | spread narrows |
 
+## Interactive UI
+
+```bash
+streamlit run app.py
+```
+
+Sidebar controls for data source, history, swap-rate CSV upload, PCA window and
+factor count, structure types, z / half-life filters, DV01 and backtest. Tabs:
+recommendation with sized legs, curve vs PCA fair value, factor loadings and
+scores, a sortable explorer for every structure, backtest, and raw data download.
+
 ## Usage
 
 ```bash
